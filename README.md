@@ -5,7 +5,7 @@
 </p>
 
 <p>
-  <h4 align="center"><b>"Chai ☕,Code 👩‍💻,Fitness 🧘🏻‍♀️, Travel 🗺️ & Books 📚"</b></h4>
+  <h4 align="center"><b>"Caffeine ☕,Code 👩‍💻,Fitness 🧘🏻‍♀️, Travel 🗺️ & Books 📚"</b></h4>
 </p>
 
 
@@ -22,7 +22,6 @@
 ### I am a Software Engineer at Microsoft
 - 🌱 I’m currently working on open source projects and learning along the way :grin:
 - 👯 I’m looking to collaborate with other Developers :wink:
-- 🥅 2025 Goals : Be consistent
 - 💬 Ask me about anything, I am happy to help :smile:
 - 📬 How to reach me: **[Linkedin](https://www.linkedin.com/in/sai-janani/)**
 - 🧗 I try to: Get better each and everyday
